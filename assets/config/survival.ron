@@ -1,0 +1,9 @@
+(
+    // 每分钟的体温损失。暴风雪替代其他气温，室内不失温。
+    day_cold: 12, night_cold: 22, snow_extra: 3, blizzard_cold: 40,
+    // 每分钟的饱食度损失。
+    sleep_food: 3, idle_food: 6, walk_food: 9, work_food: 12, run_food: 15,
+    // 其余均为每秒的点数。
+    sprint_cost: 8.3, walk_rest: 5, idle_rest: 10, seated_rest: 16, sleep_rest: 25,
+    fire_heat: 6, cold_damage: 1.67, hunger_damage: 0.5,
+)

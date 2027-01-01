@@ -1,0 +1,40 @@
+冬日求生 · 音效来源与许可
+
+本目录音效均取自已发布的素材，转为单声道 22050 Hz、16 位 PCM WAV，并调整音量。
+战斗、野外操作、环境与界面素材的作者和剪辑说明分别见 combat、field、wild、signals 子目录的 LICENSE.txt。
+车、船录音另截取了适合循环的片段。下列原作者未参与本游戏制作。
+
+CC BY 3.0（署名） https://creativecommons.org/licenses/by/3.0/
+
+plane.wav — Airplane Prop Loop，原始录音 jakobthiesen，循环剪辑 AntumDeluge
+  https://freesound.org/s/188423/
+  https://opengameart.org/content/airplane-prop-loop （airplane_prop.flac）
+
+CC0 1.0（公共领域贡献） https://creativecommons.org/publicdomain/zero/1.0/
+
+wind.wav — wind whoosh loop，SketchMan3
+  https://opengameart.org/content/wind-whoosh-loop （wind woosh loop.ogg）
+
+snow_1.wav、snow_2.wav — 4 dry snow steps，Iwan “qubodup” Gabovitch
+  https://opengameart.org/content/4-dry-snow-steps
+  snow_step_dry-01.flac、snow_step_dry-03.flac
+
+100 CC0 SFX #2，rubberduck
+  https://opengameart.org/content/100-cc0-sfx-2 （sfx_100_v2.zip）
+  wood_1.wav    — sfx100v2_footstep_wood_01.ogg
+  wood_2.wav    — sfx100v2_footstep_wood_02.ogg
+  pickup.wav    — sfx100v2_items_01.ogg
+  impact.wav    — sfx100v2_hit_01.ogg
+  power_on.wav  — sfx100v2_switch_01.ogg
+  power_off.wav — sfx100v2_switch_02.ogg
+
+Basic Sound Effects，n4
+  https://opengameart.org/content/basic-sound-effects
+  bell.wav — bell1.mp3
+
+car.wav — engine_idle_loop.wav，ReadeOnly，原始录音 joanfelipsound
+  https://freesound.org/people/ReadeOnly/sounds/186935/ （高清试听版 0.267–5.796 秒）
+  https://freesound.org/people/joanfelipsound/sounds/57939/
+
+boat.wav — 2x115HP Yamaha.wav，paulprit
+  https://freesound.org/people/paulprit/sounds/593025/ （高清试听版 7.980–14.001 秒）

@@ -1,0 +1,4125 @@
+[
+  {
+    "id": "ranger",
+    "name": "橙色防寒服",
+    "bones": 21,
+    "clips": [
+      {
+        "name": "Idle",
+        "seconds": 5.4
+      },
+      {
+        "name": "Walk",
+        "seconds": 0.76
+      },
+      {
+        "name": "Run",
+        "seconds": 0.56
+      },
+      {
+        "name": "Repair",
+        "seconds": 2.4
+      },
+      {
+        "name": "Signal",
+        "seconds": 1.65
+      },
+      {
+        "name": "Chop",
+        "seconds": 0.8
+      },
+      {
+        "name": "Sit",
+        "seconds": 5.6
+      },
+      {
+        "name": "Warm",
+        "seconds": 3.6
+      },
+      {
+        "name": "Sleep",
+        "seconds": 4.2
+      },
+      {
+        "name": "Punch",
+        "seconds": 0.8
+      },
+      {
+        "name": "Bash",
+        "seconds": 0.8
+      },
+      {
+        "name": "Slash",
+        "seconds": 0.8
+      },
+      {
+        "name": "Thrust",
+        "seconds": 0.8
+      },
+      {
+        "name": "Dig",
+        "seconds": 0.8
+      },
+      {
+        "name": "Mine",
+        "seconds": 0.8
+      },
+      {
+        "name": "Search",
+        "seconds": 1.1
+      },
+      {
+        "name": "Gather",
+        "seconds": 1.1
+      },
+      {
+        "name": "Rescue",
+        "seconds": 2.0
+      },
+      {
+        "name": "Lever",
+        "seconds": 1.2
+      },
+      {
+        "name": "Radio",
+        "seconds": 2.5
+      },
+      {
+        "name": "Pour",
+        "seconds": 2.0
+      },
+      {
+        "name": "Lift",
+        "seconds": 1.7
+      },
+      {
+        "name": "Carry",
+        "seconds": 3.0
+      },
+      {
+        "name": "Haul",
+        "seconds": 0.96
+      },
+      {
+        "name": "Fish",
+        "seconds": 2.6
+      },
+      {
+        "name": "Reel",
+        "seconds": 0.82
+      },
+      {
+        "name": "Down",
+        "seconds": 4.8
+      },
+      {
+        "name": "Flinch",
+        "seconds": 0.4
+      },
+      {
+        "name": "Eat",
+        "seconds": 1.12
+      },
+      {
+        "name": "Treat",
+        "seconds": 1.36
+      },
+      {
+        "name": "Place",
+        "seconds": 0.9
+      },
+      {
+        "name": "Limp",
+        "seconds": 0.81
+      },
+      {
+        "name": "Cold",
+        "seconds": 3.6
+      },
+      {
+        "name": "Winded",
+        "seconds": 2.3
+      },
+      {
+        "name": "Caught",
+        "seconds": 1.6
+      },
+      {
+        "name": "Board",
+        "seconds": 1.4
+      }
+    ],
+    "lods": [
+      {
+        "file": "ranger.glb",
+        "bytes": 4042552,
+        "vertices": 34240,
+        "triangles": 17200,
+        "blended": 9290,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.44999998807907104,
+            0.0,
+            -0.48489999771118164
+          ],
+          [
+            0.44999998807907104,
+            2.0296075344085693,
+            0.25
+          ]
+        ]
+      },
+      {
+        "file": "ranger_far.glb",
+        "bytes": 1757548,
+        "vertices": 11694,
+        "triangles": 6010,
+        "blended": 3920,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.44999998807907104,
+            0.0,
+            -0.48489999771118164
+          ],
+          [
+            0.44999998807907104,
+            2.0268502235412598,
+            0.25
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "station",
+    "name": "高山观测站",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "station.glb",
+        "bytes": 2204376,
+        "vertices": 31676,
+        "triangles": 15502,
+        "blended": 0,
+        "primitives": 43,
+        "bounds": [
+          [
+            -3.704190492630005,
+            0.0,
+            -2.8059470653533936
+          ],
+          [
+            3.831552505493164,
+            6.247000217437744,
+            3.3569984436035156
+          ]
+        ]
+      },
+      {
+        "file": "station_far.glb",
+        "bytes": 432008,
+        "vertices": 10342,
+        "triangles": 5188,
+        "blended": 0,
+        "primitives": 37,
+        "bounds": [
+          [
+            -3.6391139030456543,
+            0.0,
+            -2.7644968032836914
+          ],
+          [
+            3.817552328109741,
+            6.247000217437744,
+            3.3662099838256836
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crawler",
+    "name": "履带救援车",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "crawler.glb",
+        "bytes": 2998736,
+        "vertices": 45356,
+        "triangles": 23236,
+        "blended": 0,
+        "primitives": 7,
+        "bounds": [
+          [
+            -1.5455000400543213,
+            6.938893903907228e-18,
+            -2.424999952316284
+          ],
+          [
+            1.5455000400543213,
+            3.5862176418304443,
+            2.424999952316284
+          ]
+        ]
+      },
+      {
+        "file": "crawler_far.glb",
+        "bytes": 416292,
+        "vertices": 10454,
+        "triangles": 5646,
+        "blended": 0,
+        "primitives": 7,
+        "bounds": [
+          [
+            -1.5455000400543213,
+            2.7755575615628914e-17,
+            -2.4183156490325928
+          ],
+          [
+            1.5455000400543213,
+            3.586040735244751,
+            2.424999952316284
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "relay",
+    "name": "中继天线",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "relay.glb",
+        "bytes": 1188776,
+        "vertices": 15859,
+        "triangles": 8419,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -1.2437429428100586,
+            0.0,
+            -1.1360000371932983
+          ],
+          [
+            2.122272491455078,
+            6.056000232696533,
+            1.6673773527145386
+          ]
+        ]
+      },
+      {
+        "file": "relay_far.glb",
+        "bytes": 257208,
+        "vertices": 6445,
+        "triangles": 3333,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -1.2437429428100586,
+            0.0,
+            -1.1360000371932983
+          ],
+          [
+            2.122272491455078,
+            6.056000232696533,
+            1.366431474685669
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cache",
+    "name": "防寒装备箱",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "cache.glb",
+        "bytes": 517360,
+        "vertices": 6555,
+        "triangles": 3194,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.7099999785423279,
+            0.0,
+            -0.43700000643730164
+          ],
+          [
+            0.7099999785423279,
+            0.7239999771118164,
+            0.4557569921016693
+          ]
+        ]
+      },
+      {
+        "file": "cache_far.glb",
+        "bytes": 68960,
+        "vertices": 1698,
+        "triangles": 854,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.7099999785423279,
+            0.0,
+            -0.425506591796875
+          ],
+          [
+            0.7031245827674866,
+            0.7239999771118164,
+            0.4557569921016693
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radio",
+    "name": "野外电台",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "radio.glb",
+        "bytes": 672584,
+        "vertices": 8442,
+        "triangles": 4292,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.05999999865889549,
+            0.0,
+            -0.04880046844482422
+          ],
+          [
+            0.1261129081249237,
+            0.36000001430511475,
+            0.04324999824166298
+          ]
+        ]
+      },
+      {
+        "file": "radio_far.glb",
+        "bytes": 72316,
+        "vertices": 1710,
+        "triangles": 922,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.05999999865889549,
+            0.0,
+            -0.04967721179127693
+          ],
+          [
+            0.12578460574150085,
+            0.36000001430511475,
+            0.04324999824166298
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spruce",
+    "name": "积雪云杉",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "spruce.glb",
+        "bytes": 1466156,
+        "vertices": 21352,
+        "triangles": 10914,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -1.628919005393982,
+            -0.12136054784059525,
+            -1.6714158058166504
+          ],
+          [
+            1.5613727569580078,
+            7.159999847412109,
+            1.4556511640548706
+          ]
+        ]
+      },
+      {
+        "file": "spruce_far.glb",
+        "bytes": 233852,
+        "vertices": 5890,
+        "triangles": 2926,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -1.6308135986328125,
+            -0.1567472517490387,
+            -1.6769956350326538
+          ],
+          [
+            1.5627787113189697,
+            7.159999847412109,
+            1.4563007354736328
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pine",
+    "name": "迎风赤松",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "pine.glb",
+        "bytes": 1046952,
+        "vertices": 14688,
+        "triangles": 7690,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -1.7756028175354004,
+            -0.15926823019981384,
+            -1.9344443082809448
+          ],
+          [
+            1.9700218439102173,
+            5.995703220367432,
+            1.702401876449585
+          ]
+        ]
+      },
+      {
+        "file": "pine_far.glb",
+        "bytes": 317948,
+        "vertices": 8040,
+        "triangles": 4042,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -1.7798022031784058,
+            -0.14179594814777374,
+            -1.9384604692459106
+          ],
+          [
+            1.9301936626434326,
+            6.004085540771484,
+            1.7068408727645874
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "birch",
+    "name": "霜枝白桦",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "birch.glb",
+        "bytes": 908464,
+        "vertices": 13116,
+        "triangles": 6850,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -2.3211374282836914,
+            -0.15538179874420166,
+            -2.212397813796997
+          ],
+          [
+            2.029215097427368,
+            6.820656776428223,
+            1.8354227542877197
+          ]
+        ]
+      },
+      {
+        "file": "birch_far.glb",
+        "bytes": 229144,
+        "vertices": 5764,
+        "triangles": 3034,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -2.116575241088867,
+            -0.13730370998382568,
+            -2.0103647708892822
+          ],
+          [
+            1.8680981397628784,
+            6.506289958953857,
+            1.6221672296524048
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "snag",
+    "name": "风折枯木",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "snag.glb",
+        "bytes": 277912,
+        "vertices": 3128,
+        "triangles": 1640,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.8450806140899658,
+            -0.14592833817005157,
+            -0.6599957942962646
+          ],
+          [
+            0.926169753074646,
+            4.428818702697754,
+            1.0281368494033813
+          ]
+        ]
+      },
+      {
+        "file": "snag_far.glb",
+        "bytes": 83324,
+        "vertices": 2050,
+        "triangles": 1018,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.8454596400260925,
+            -0.15716874599456787,
+            -0.6374623775482178
+          ],
+          [
+            0.9278199672698975,
+            4.428818702697754,
+            1.0291553735733032
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "granite",
+    "name": "覆雪岩簇",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "granite.glb",
+        "bytes": 187344,
+        "vertices": 1664,
+        "triangles": 852,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -1.5294007062911987,
+            -0.8030309081077576,
+            -1.403800368309021
+          ],
+          [
+            1.5281404256820679,
+            2.0457301139831543,
+            1.4610575437545776
+          ]
+        ]
+      },
+      {
+        "file": "granite_far.glb",
+        "bytes": 31096,
+        "vertices": 747,
+        "triangles": 385,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -1.4304779767990112,
+            -0.8030309081077576,
+            -1.238434910774231
+          ],
+          [
+            1.340382695198059,
+            2.0457301139831543,
+            1.3475651741027832
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "basalt",
+    "name": "玄武岩柱",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "basalt.glb",
+        "bytes": 212076,
+        "vertices": 2057,
+        "triangles": 1045,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -1.4304779767990112,
+            -0.7120510935783386,
+            -1.429909586906433
+          ],
+          [
+            1.4874745607376099,
+            2.1450209617614746,
+            1.4973742961883545
+          ]
+        ]
+      },
+      {
+        "file": "basalt_far.glb",
+        "bytes": 41036,
+        "vertices": 1002,
+        "triangles": 512,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -1.4304779767990112,
+            -0.7120510935783386,
+            -1.238434910774231
+          ],
+          [
+            1.3169809579849243,
+            2.1450209617614746,
+            1.3475651741027832
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slate",
+    "name": "层叠板岩",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "slate.glb",
+        "bytes": 199192,
+        "vertices": 1852,
+        "triangles": 948,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -1.5401397943496704,
+            -0.8434886336326599,
+            -1.3728715181350708
+          ],
+          [
+            1.482096552848816,
+            1.9518667459487915,
+            1.5586464405059814
+          ]
+        ]
+      },
+      {
+        "file": "slate_far.glb",
+        "bytes": 36568,
+        "vertices": 887,
+        "triangles": 457,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -1.4304779767990112,
+            -0.8434886336326599,
+            -1.238434910774231
+          ],
+          [
+            1.3169809579849243,
+            1.9518667459487915,
+            1.3475651741027832
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quartz",
+    "name": "石英岩脉",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "quartz.glb",
+        "bytes": 186908,
+        "vertices": 1709,
+        "triangles": 865,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -1.4560465812683105,
+            -0.6252899169921875,
+            -1.2470767498016357
+          ],
+          [
+            1.5959303379058838,
+            1.8700000047683716,
+            1.48223078250885
+          ]
+        ]
+      },
+      {
+        "file": "quartz_far.glb",
+        "bytes": 37228,
+        "vertices": 885,
+        "triangles": 443,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -1.4304779767990112,
+            -0.6252899169921875,
+            -1.238434910774231
+          ],
+          [
+            1.3169809579849243,
+            1.8700000047683716,
+            1.3475651741027832
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sandstone",
+    "name": "风蚀砂岩",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "sandstone.glb",
+        "bytes": 186788,
+        "vertices": 1655,
+        "triangles": 849,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -1.4529956579208374,
+            -0.7533363103866577,
+            -1.3606735467910767
+          ],
+          [
+            1.5527995824813843,
+            1.833901286125183,
+            1.460815191268921
+          ]
+        ]
+      },
+      {
+        "file": "sandstone_far.glb",
+        "bytes": 40468,
+        "vertices": 987,
+        "triangles": 505,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -1.4529956579208374,
+            -0.7533363103866577,
+            -1.3606735467910767
+          ],
+          [
+            1.3435819149017334,
+            1.833901286125183,
+            1.3475651741027832
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rubble",
+    "name": "碎石堆",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "rubble.glb",
+        "bytes": 135456,
+        "vertices": 1406,
+        "triangles": 734,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -1.4304779767990112,
+            -0.1905389130115509,
+            -1.5481760501861572
+          ],
+          [
+            1.510676383972168,
+            0.5661632418632507,
+            1.3539085388183594
+          ]
+        ]
+      },
+      {
+        "file": "rubble_far.glb",
+        "bytes": 30680,
+        "vertices": 756,
+        "triangles": 396,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -1.4304779767990112,
+            -0.1905389130115509,
+            -1.238434910774231
+          ],
+          [
+            1.3169809579849243,
+            0.5661632418632507,
+            1.3475651741027832
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guide",
+    "name": "青色防寒服",
+    "bones": 21,
+    "clips": [
+      {
+        "name": "Idle",
+        "seconds": 5.4
+      },
+      {
+        "name": "Walk",
+        "seconds": 0.76
+      },
+      {
+        "name": "Run",
+        "seconds": 0.56
+      },
+      {
+        "name": "Repair",
+        "seconds": 2.4
+      },
+      {
+        "name": "Signal",
+        "seconds": 1.65
+      },
+      {
+        "name": "Chop",
+        "seconds": 0.8
+      },
+      {
+        "name": "Sit",
+        "seconds": 5.6
+      },
+      {
+        "name": "Warm",
+        "seconds": 3.6
+      },
+      {
+        "name": "Sleep",
+        "seconds": 4.2
+      },
+      {
+        "name": "Punch",
+        "seconds": 0.8
+      },
+      {
+        "name": "Bash",
+        "seconds": 0.8
+      },
+      {
+        "name": "Slash",
+        "seconds": 0.8
+      },
+      {
+        "name": "Thrust",
+        "seconds": 0.8
+      },
+      {
+        "name": "Dig",
+        "seconds": 0.8
+      },
+      {
+        "name": "Mine",
+        "seconds": 0.8
+      },
+      {
+        "name": "Search",
+        "seconds": 1.1
+      },
+      {
+        "name": "Gather",
+        "seconds": 1.1
+      },
+      {
+        "name": "Rescue",
+        "seconds": 2.0
+      },
+      {
+        "name": "Lever",
+        "seconds": 1.2
+      },
+      {
+        "name": "Radio",
+        "seconds": 2.5
+      },
+      {
+        "name": "Pour",
+        "seconds": 2.0
+      },
+      {
+        "name": "Lift",
+        "seconds": 1.7
+      },
+      {
+        "name": "Carry",
+        "seconds": 3.0
+      },
+      {
+        "name": "Haul",
+        "seconds": 0.96
+      },
+      {
+        "name": "Fish",
+        "seconds": 2.6
+      },
+      {
+        "name": "Reel",
+        "seconds": 0.82
+      },
+      {
+        "name": "Down",
+        "seconds": 4.8
+      },
+      {
+        "name": "Flinch",
+        "seconds": 0.4
+      },
+      {
+        "name": "Eat",
+        "seconds": 1.12
+      },
+      {
+        "name": "Treat",
+        "seconds": 1.36
+      },
+      {
+        "name": "Place",
+        "seconds": 0.9
+      },
+      {
+        "name": "Limp",
+        "seconds": 0.81
+      },
+      {
+        "name": "Cold",
+        "seconds": 3.6
+      },
+      {
+        "name": "Winded",
+        "seconds": 2.3
+      },
+      {
+        "name": "Caught",
+        "seconds": 1.6
+      },
+      {
+        "name": "Board",
+        "seconds": 1.4
+      }
+    ],
+    "lods": [
+      {
+        "file": "guide.glb",
+        "bytes": 4042552,
+        "vertices": 34240,
+        "triangles": 17200,
+        "blended": 9290,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.44999998807907104,
+            0.0,
+            -0.48489999771118164
+          ],
+          [
+            0.44999998807907104,
+            2.0296075344085693,
+            0.25
+          ]
+        ]
+      },
+      {
+        "file": "guide_far.glb",
+        "bytes": 1757544,
+        "vertices": 11694,
+        "triangles": 6010,
+        "blended": 3920,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.44999998807907104,
+            0.0,
+            -0.48489999771118164
+          ],
+          [
+            0.44999998807907104,
+            2.0268502235412598,
+            0.25
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gold",
+    "name": "金色防寒服",
+    "bones": 21,
+    "clips": [
+      {
+        "name": "Idle",
+        "seconds": 5.4
+      },
+      {
+        "name": "Walk",
+        "seconds": 0.76
+      },
+      {
+        "name": "Run",
+        "seconds": 0.56
+      },
+      {
+        "name": "Repair",
+        "seconds": 2.4
+      },
+      {
+        "name": "Signal",
+        "seconds": 1.65
+      },
+      {
+        "name": "Chop",
+        "seconds": 0.8
+      },
+      {
+        "name": "Sit",
+        "seconds": 5.6
+      },
+      {
+        "name": "Warm",
+        "seconds": 3.6
+      },
+      {
+        "name": "Sleep",
+        "seconds": 4.2
+      },
+      {
+        "name": "Punch",
+        "seconds": 0.8
+      },
+      {
+        "name": "Bash",
+        "seconds": 0.8
+      },
+      {
+        "name": "Slash",
+        "seconds": 0.8
+      },
+      {
+        "name": "Thrust",
+        "seconds": 0.8
+      },
+      {
+        "name": "Dig",
+        "seconds": 0.8
+      },
+      {
+        "name": "Mine",
+        "seconds": 0.8
+      },
+      {
+        "name": "Search",
+        "seconds": 1.1
+      },
+      {
+        "name": "Gather",
+        "seconds": 1.1
+      },
+      {
+        "name": "Rescue",
+        "seconds": 2.0
+      },
+      {
+        "name": "Lever",
+        "seconds": 1.2
+      },
+      {
+        "name": "Radio",
+        "seconds": 2.5
+      },
+      {
+        "name": "Pour",
+        "seconds": 2.0
+      },
+      {
+        "name": "Lift",
+        "seconds": 1.7
+      },
+      {
+        "name": "Carry",
+        "seconds": 3.0
+      },
+      {
+        "name": "Haul",
+        "seconds": 0.96
+      },
+      {
+        "name": "Fish",
+        "seconds": 2.6
+      },
+      {
+        "name": "Reel",
+        "seconds": 0.82
+      },
+      {
+        "name": "Down",
+        "seconds": 4.8
+      },
+      {
+        "name": "Flinch",
+        "seconds": 0.4
+      },
+      {
+        "name": "Eat",
+        "seconds": 1.12
+      },
+      {
+        "name": "Treat",
+        "seconds": 1.36
+      },
+      {
+        "name": "Place",
+        "seconds": 0.9
+      },
+      {
+        "name": "Limp",
+        "seconds": 0.81
+      },
+      {
+        "name": "Cold",
+        "seconds": 3.6
+      },
+      {
+        "name": "Winded",
+        "seconds": 2.3
+      },
+      {
+        "name": "Caught",
+        "seconds": 1.6
+      },
+      {
+        "name": "Board",
+        "seconds": 1.4
+      }
+    ],
+    "lods": [
+      {
+        "file": "gold.glb",
+        "bytes": 4042548,
+        "vertices": 34240,
+        "triangles": 17200,
+        "blended": 9290,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.44999998807907104,
+            0.0,
+            -0.48489999771118164
+          ],
+          [
+            0.44999998807907104,
+            2.0296075344085693,
+            0.25
+          ]
+        ]
+      },
+      {
+        "file": "gold_far.glb",
+        "bytes": 1757544,
+        "vertices": 11694,
+        "triangles": 6010,
+        "blended": 3920,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.44999998807907104,
+            0.0,
+            -0.48489999771118164
+          ],
+          [
+            0.44999998807907104,
+            2.0268502235412598,
+            0.25
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "violet",
+    "name": "紫色防寒服",
+    "bones": 21,
+    "clips": [
+      {
+        "name": "Idle",
+        "seconds": 5.4
+      },
+      {
+        "name": "Walk",
+        "seconds": 0.76
+      },
+      {
+        "name": "Run",
+        "seconds": 0.56
+      },
+      {
+        "name": "Repair",
+        "seconds": 2.4
+      },
+      {
+        "name": "Signal",
+        "seconds": 1.65
+      },
+      {
+        "name": "Chop",
+        "seconds": 0.8
+      },
+      {
+        "name": "Sit",
+        "seconds": 5.6
+      },
+      {
+        "name": "Warm",
+        "seconds": 3.6
+      },
+      {
+        "name": "Sleep",
+        "seconds": 4.2
+      },
+      {
+        "name": "Punch",
+        "seconds": 0.8
+      },
+      {
+        "name": "Bash",
+        "seconds": 0.8
+      },
+      {
+        "name": "Slash",
+        "seconds": 0.8
+      },
+      {
+        "name": "Thrust",
+        "seconds": 0.8
+      },
+      {
+        "name": "Dig",
+        "seconds": 0.8
+      },
+      {
+        "name": "Mine",
+        "seconds": 0.8
+      },
+      {
+        "name": "Search",
+        "seconds": 1.1
+      },
+      {
+        "name": "Gather",
+        "seconds": 1.1
+      },
+      {
+        "name": "Rescue",
+        "seconds": 2.0
+      },
+      {
+        "name": "Lever",
+        "seconds": 1.2
+      },
+      {
+        "name": "Radio",
+        "seconds": 2.5
+      },
+      {
+        "name": "Pour",
+        "seconds": 2.0
+      },
+      {
+        "name": "Lift",
+        "seconds": 1.7
+      },
+      {
+        "name": "Carry",
+        "seconds": 3.0
+      },
+      {
+        "name": "Haul",
+        "seconds": 0.96
+      },
+      {
+        "name": "Fish",
+        "seconds": 2.6
+      },
+      {
+        "name": "Reel",
+        "seconds": 0.82
+      },
+      {
+        "name": "Down",
+        "seconds": 4.8
+      },
+      {
+        "name": "Flinch",
+        "seconds": 0.4
+      },
+      {
+        "name": "Eat",
+        "seconds": 1.12
+      },
+      {
+        "name": "Treat",
+        "seconds": 1.36
+      },
+      {
+        "name": "Place",
+        "seconds": 0.9
+      },
+      {
+        "name": "Limp",
+        "seconds": 0.81
+      },
+      {
+        "name": "Cold",
+        "seconds": 3.6
+      },
+      {
+        "name": "Winded",
+        "seconds": 2.3
+      },
+      {
+        "name": "Caught",
+        "seconds": 1.6
+      },
+      {
+        "name": "Board",
+        "seconds": 1.4
+      }
+    ],
+    "lods": [
+      {
+        "file": "violet.glb",
+        "bytes": 4042552,
+        "vertices": 34240,
+        "triangles": 17200,
+        "blended": 9290,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.44999998807907104,
+            0.0,
+            -0.48489999771118164
+          ],
+          [
+            0.44999998807907104,
+            2.0296075344085693,
+            0.25
+          ]
+        ]
+      },
+      {
+        "file": "violet_far.glb",
+        "bytes": 1757548,
+        "vertices": 11694,
+        "triangles": 6010,
+        "blended": 3920,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.44999998807907104,
+            0.0,
+            -0.48489999771118164
+          ],
+          [
+            0.44999998807907104,
+            2.0268502235412598,
+            0.25
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "axe",
+    "name": "伐木斧",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "axe.glb",
+        "bytes": 389428,
+        "vertices": 3196,
+        "triangles": 1746,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -0.10671615600585938,
+            -0.18799999356269836,
+            -0.04349999874830246
+          ],
+          [
+            0.20600000023841858,
+            0.5260000228881836,
+            0.04349999874830246
+          ]
+        ]
+      },
+      {
+        "file": "axe_far.glb",
+        "bytes": 51208,
+        "vertices": 1200,
+        "triangles": 604,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -0.10671740025281906,
+            -0.18799999356269836,
+            -0.0430000014603138
+          ],
+          [
+            0.20600000023841858,
+            0.5260000228881836,
+            0.0430000014603138
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stick",
+    "name": "木棍",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "stick.glb",
+        "bytes": 197408,
+        "vertices": 1828,
+        "triangles": 1004,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.09641548991203308,
+            -0.13463999330997467,
+            -0.05002077296376228
+          ],
+          [
+            0.10268254578113556,
+            0.597320020198822,
+            0.04699999839067459
+          ]
+        ]
+      },
+      {
+        "file": "stick_far.glb",
+        "bytes": 21252,
+        "vertices": 494,
+        "triangles": 260,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.09641548991203308,
+            -0.13463999330997467,
+            -0.05002077296376228
+          ],
+          [
+            0.09969481080770493,
+            0.595406711101532,
+            0.044020771980285645
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wood",
+    "name": "木材",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "wood.glb",
+        "bytes": 134676,
+        "vertices": 1461,
+        "triangles": 743,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.2645702064037323,
+            0.0,
+            -0.17253457009792328
+          ],
+          [
+            0.2514403462409973,
+            0.27273431420326233,
+            0.17479585111141205
+          ]
+        ]
+      },
+      {
+        "file": "wood_far.glb",
+        "bytes": 35108,
+        "vertices": 870,
+        "triangles": 452,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.2645702064037323,
+            0.0,
+            -0.17253457009792328
+          ],
+          [
+            0.2514403462409973,
+            0.27157267928123474,
+            0.17479585111141205
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stone",
+    "name": "石料",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "stone.glb",
+        "bytes": 73504,
+        "vertices": 429,
+        "triangles": 184,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.205540269613266,
+            0.0,
+            -0.17231248319149017
+          ],
+          [
+            0.193090558052063,
+            0.20600000023841858,
+            0.1689060926437378
+          ]
+        ]
+      },
+      {
+        "file": "stone_far.glb",
+        "bytes": 13248,
+        "vertices": 317,
+        "triangles": 128,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.205540269613266,
+            0.0,
+            -0.1669647991657257
+          ],
+          [
+            0.193090558052063,
+            0.20600000023841858,
+            0.1689060926437378
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pickaxe",
+    "name": "矿镐",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "pickaxe.glb",
+        "bytes": 426788,
+        "vertices": 3790,
+        "triangles": 2032,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -0.3179999887943268,
+            -0.18799999356269836,
+            -0.057999998331069946
+          ],
+          [
+            0.36399999260902405,
+            0.7639999985694885,
+            0.057999998331069946
+          ]
+        ]
+      },
+      {
+        "file": "pickaxe_far.glb",
+        "bytes": 58240,
+        "vertices": 1380,
+        "triangles": 696,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -0.3179999887943268,
+            -0.18799999356269836,
+            -0.057999998331069946
+          ],
+          [
+            0.36399999260902405,
+            0.7639999985694885,
+            0.057999998331069946
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shovel",
+    "name": "伸缩雪铲",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "shovel.glb",
+        "bytes": 293952,
+        "vertices": 2967,
+        "triangles": 1691,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.1720000058412552,
+            -0.7910000085830688,
+            -0.04010000079870224
+          ],
+          [
+            0.1720000058412552,
+            0.05782535672187805,
+            0.04820000007748604
+          ]
+        ]
+      },
+      {
+        "file": "shovel_far.glb",
+        "bytes": 35588,
+        "vertices": 840,
+        "triangles": 436,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.1720000058412552,
+            -0.7910000085830688,
+            -0.04010000079870224
+          ],
+          [
+            0.1720000058412552,
+            0.05687430128455162,
+            0.04820000007748604
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knife",
+    "name": "求生刀",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "knife.glb",
+        "bytes": 290228,
+        "vertices": 2306,
+        "triangles": 1160,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.04100000113248825,
+            -0.14399999380111694,
+            -0.023000000044703484
+          ],
+          [
+            0.04800000041723251,
+            0.25200000405311584,
+            0.023000000044703484
+          ]
+        ]
+      },
+      {
+        "file": "knife_far.glb",
+        "bytes": 33780,
+        "vertices": 776,
+        "triangles": 380,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.04100000113248825,
+            -0.14399999380111694,
+            -0.02199999988079071
+          ],
+          [
+            0.04759807512164116,
+            0.25200000405311584,
+            0.02199999988079071
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lantern",
+    "name": "营地提灯",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "lantern.glb",
+        "bytes": 474064,
+        "vertices": 5958,
+        "triangles": 3100,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.1275048404932022,
+            0.0,
+            -0.10400000214576721
+          ],
+          [
+            0.12800000607967377,
+            0.40236374735832214,
+            0.11599999666213989
+          ]
+        ]
+      },
+      {
+        "file": "lantern_far.glb",
+        "bytes": 94012,
+        "vertices": 2314,
+        "triangles": 1188,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.1269717961549759,
+            0.0,
+            -0.0989098772406578
+          ],
+          [
+            0.12733012437820435,
+            0.4014126658439636,
+            0.11599999666213989
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "torch",
+    "name": "火把",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "torch.glb",
+        "bytes": 297912,
+        "vertices": 3428,
+        "triangles": 1758,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.07599999755620956,
+            0.0,
+            -0.07599999755620956
+          ],
+          [
+            0.07599999755620956,
+            0.800000011920929,
+            0.07599999755620956
+          ]
+        ]
+      },
+      {
+        "file": "torch_far.glb",
+        "bytes": 65784,
+        "vertices": 1636,
+        "triangles": 832,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.07599999755620956,
+            0.0,
+            -0.07599999755620956
+          ],
+          [
+            0.07599999755620956,
+            0.800000011920929,
+            0.07599999755620956
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campfire",
+    "name": "火堆",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "campfire.glb",
+        "bytes": 299456,
+        "vertices": 3332,
+        "triangles": 1760,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.34885555505752563,
+            0.0,
+            -0.34409788250923157
+          ],
+          [
+            0.3445940613746643,
+            0.19551056623458862,
+            0.34676632285118103
+          ]
+        ]
+      },
+      {
+        "file": "campfire_far.glb",
+        "bytes": 75368,
+        "vertices": 1872,
+        "triangles": 1012,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.34885555505752563,
+            0.0,
+            -0.34409788250923157
+          ],
+          [
+            0.3445940613746643,
+            0.19551056623458862,
+            0.34676632285118103
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cell",
+    "name": "动力电池",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "cell.glb",
+        "bytes": 316576,
+        "vertices": 3350,
+        "triangles": 1638,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.27000001072883606,
+            0.0,
+            -0.20550000667572021
+          ],
+          [
+            0.27000001072883606,
+            0.3230000138282776,
+            0.20550000667572021
+          ]
+        ]
+      },
+      {
+        "file": "cell_far.glb",
+        "bytes": 31904,
+        "vertices": 746,
+        "triangles": 390,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.27000001072883606,
+            0.0,
+            -0.20550000667572021
+          ],
+          [
+            0.27000001072883606,
+            0.3230000138282776,
+            0.20550000667572021
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meal",
+    "name": "应急口粮",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "meal.glb",
+        "bytes": 161892,
+        "vertices": 1536,
+        "triangles": 604,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.27000001072883606,
+            0.0,
+            -0.21899999678134918
+          ],
+          [
+            0.27000001072883606,
+            0.23005999624729156,
+            0.21899999678134918
+          ]
+        ]
+      },
+      {
+        "file": "meal_far.glb",
+        "bytes": 16524,
+        "vertices": 380,
+        "triangles": 160,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.27000001072883606,
+            0.0,
+            -0.21899999678134918
+          ],
+          [
+            0.27000001072883606,
+            0.23005999624729156,
+            0.21899999678134918
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fish",
+    "name": "鲜鱼",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "fish.glb",
+        "bytes": 105140,
+        "vertices": 1203,
+        "triangles": 557,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.3499999940395355,
+            0.0,
+            -0.164000004529953
+          ],
+          [
+            0.3499999940395355,
+            0.13765569031238556,
+            0.1509999930858612
+          ]
+        ]
+      },
+      {
+        "file": "fish_far.glb",
+        "bytes": 24484,
+        "vertices": 604,
+        "triangles": 278,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.3499999940395355,
+            0.0,
+            -0.164000004529953
+          ],
+          [
+            0.3499999940395355,
+            0.13956864178180695,
+            0.1509999930858612
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grilled",
+    "name": "烤鱼",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "grilled.glb",
+        "bytes": 203020,
+        "vertices": 1463,
+        "triangles": 701,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.3970000147819519,
+            0.0,
+            -0.127920001745224
+          ],
+          [
+            0.3970000147819519,
+            0.10887882113456726,
+            0.11777999997138977
+          ]
+        ]
+      },
+      {
+        "file": "grilled_far.glb",
+        "bytes": 32212,
+        "vertices": 760,
+        "triangles": 358,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.3970000147819519,
+            0.0,
+            -0.127920001745224
+          ],
+          [
+            0.3970000147819519,
+            0.10886354744434357,
+            0.11777999997138977
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meat",
+    "name": "生肉",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "meat.glb",
+        "bytes": 68916,
+        "vertices": 624,
+        "triangles": 311,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.28999999165534973,
+            0.0,
+            -0.1770000010728836
+          ],
+          [
+            0.28999999165534973,
+            0.14337840676307678,
+            0.17900000512599945
+          ]
+        ]
+      },
+      {
+        "file": "meat_far.glb",
+        "bytes": 15108,
+        "vertices": 360,
+        "triangles": 179,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.28999999165534973,
+            0.0,
+            -0.1770000010728836
+          ],
+          [
+            0.28999999165534973,
+            0.14309099316596985,
+            0.17900000512599945
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "steak",
+    "name": "烤肉",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "steak.glb",
+        "bytes": 71324,
+        "vertices": 661,
+        "triangles": 342,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.28130000829696655,
+            0.0,
+            -0.17169000208377838
+          ],
+          [
+            0.28130000829696655,
+            0.14061392843723297,
+            0.1736299991607666
+          ]
+        ]
+      },
+      {
+        "file": "steak_far.glb",
+        "bytes": 15176,
+        "vertices": 361,
+        "triangles": 184,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.28130000829696655,
+            0.0,
+            -0.17169000208377838
+          ],
+          [
+            0.28130000829696655,
+            0.13982556760311127,
+            0.1736299991607666
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bow",
+    "name": "反曲弓",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "bow.glb",
+        "bytes": 356508,
+        "vertices": 2600,
+        "triangles": 1506,
+        "blended": 0,
+        "primitives": 9,
+        "bounds": [
+          [
+            -0.04399999976158142,
+            -0.759312629699707,
+            -0.41478094458580017
+          ],
+          [
+            0.10362999886274338,
+            0.759312629699707,
+            0.5090000033378601
+          ]
+        ]
+      },
+      {
+        "file": "bow_far.glb",
+        "bytes": 37372,
+        "vertices": 782,
+        "triangles": 410,
+        "blended": 0,
+        "primitives": 8,
+        "bounds": [
+          [
+            -0.04399999976158142,
+            -0.759312629699707,
+            -0.41478094458580017
+          ],
+          [
+            0.10312999784946442,
+            0.759312629699707,
+            0.5090000033378601
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arrow",
+    "name": "箭矢",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "arrow.glb",
+        "bytes": 174540,
+        "vertices": 1048,
+        "triangles": 548,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.34037142992019653,
+            0.0,
+            -0.12540607154369354
+          ],
+          [
+            0.33953404426574707,
+            0.07400000095367432,
+            0.11568846553564072
+          ]
+        ]
+      },
+      {
+        "file": "arrow_far.glb",
+        "bytes": 19232,
+        "vertices": 424,
+        "triangles": 212,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.34037142992019653,
+            0.0,
+            -0.12540607154369354
+          ],
+          [
+            0.33953404426574707,
+            0.0729999989271164,
+            0.11568846553564072
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crossbow",
+    "name": "猎弩",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "crossbow.glb",
+        "bytes": 359160,
+        "vertices": 2638,
+        "triangles": 1394,
+        "blended": 0,
+        "primitives": 10,
+        "bounds": [
+          [
+            -0.503000020980835,
+            -0.12150000035762787,
+            -0.22599999606609344
+          ],
+          [
+            0.503000020980835,
+            0.210999995470047,
+            0.5339999794960022
+          ]
+        ]
+      },
+      {
+        "file": "crossbow_far.glb",
+        "bytes": 45088,
+        "vertices": 962,
+        "triangles": 494,
+        "blended": 0,
+        "primitives": 9,
+        "bounds": [
+          [
+            -0.49874165654182434,
+            -0.12150000035762787,
+            -0.22599999606609344
+          ],
+          [
+            0.503000020980835,
+            0.210999995470047,
+            0.5339999794960022
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pistol",
+    "name": "手枪",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "pistol.glb",
+        "bytes": 290580,
+        "vertices": 2226,
+        "triangles": 1136,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.04450000077486038,
+            -0.12150000035762787,
+            -0.07599999755620956
+          ],
+          [
+            0.04450000077486038,
+            0.18000000715255737,
+            0.2770000100135803
+          ]
+        ]
+      },
+      {
+        "file": "pistol_far.glb",
+        "bytes": 35716,
+        "vertices": 784,
+        "triangles": 400,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.04399999976158142,
+            -0.12150000035762787,
+            -0.07599999755620956
+          ],
+          [
+            0.04399999976158142,
+            0.18000000715255737,
+            0.2770000100135803
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rifle",
+    "name": "步枪",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "rifle.glb",
+        "bytes": 391704,
+        "vertices": 3238,
+        "triangles": 1692,
+        "blended": 0,
+        "primitives": 8,
+        "bounds": [
+          [
+            -0.05299999937415123,
+            -0.12150000035762787,
+            -0.4259999990463257
+          ],
+          [
+            0.11587429791688919,
+            0.26740598678588867,
+            0.7990000247955322
+          ]
+        ]
+      },
+      {
+        "file": "rifle_far.glb",
+        "bytes": 56188,
+        "vertices": 1266,
+        "triangles": 648,
+        "blended": 0,
+        "primitives": 8,
+        "bounds": [
+          [
+            -0.05299999937415123,
+            -0.12150000035762787,
+            -0.4259999990463257
+          ],
+          [
+            0.11391858756542206,
+            0.26740598678588867,
+            0.7990000247955322
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shotgun",
+    "name": "霰弹枪",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "shotgun.glb",
+        "bytes": 409436,
+        "vertices": 3502,
+        "triangles": 1836,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.054499998688697815,
+            -0.12150000035762787,
+            -0.4259999990463257
+          ],
+          [
+            0.07100000232458115,
+            0.18549999594688416,
+            0.6399999856948853
+          ]
+        ]
+      },
+      {
+        "file": "shotgun_far.glb",
+        "bytes": 52288,
+        "vertices": 1204,
+        "triangles": 628,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -0.05249999836087227,
+            -0.12150000035762787,
+            -0.4259999990463257
+          ],
+          [
+            0.07100000232458115,
+            0.18549999594688416,
+            0.6399999856948853
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ammo",
+    "name": "子弹",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "ammo.glb",
+        "bytes": 159568,
+        "vertices": 1472,
+        "triangles": 858,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.1850000023841858,
+            0.0,
+            -0.07349999994039536
+          ],
+          [
+            0.1850000023841858,
+            0.2930000126361847,
+            0.07400000095367432
+          ]
+        ]
+      },
+      {
+        "file": "ammo_far.glb",
+        "bytes": 23372,
+        "vertices": 548,
+        "triangles": 294,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.1850000023841858,
+            0.0,
+            -0.07349999994039536
+          ],
+          [
+            0.1850000023841858,
+            0.2930000126361847,
+            0.07400000095367432
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spear",
+    "name": "长矛",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "spear.glb",
+        "bytes": 231772,
+        "vertices": 1328,
+        "triangles": 762,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.09000000357627869,
+            -0.14651572704315186,
+            -0.47999998927116394
+          ],
+          [
+            0.09000000357627869,
+            0.04469965770840645,
+            1.1970000267028809
+          ]
+        ]
+      },
+      {
+        "file": "spear_far.glb",
+        "bytes": 21452,
+        "vertices": 458,
+        "triangles": 238,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.09000000357627869,
+            -0.14909091591835022,
+            -0.47999998927116394
+          ],
+          [
+            0.09000000357627869,
+            0.04469965770840645,
+            1.1970000267028809
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trap",
+    "name": "捕兽夹",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "trap.glb",
+        "bytes": 182764,
+        "vertices": 1843,
+        "triangles": 1015,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.3269999921321869,
+            0.0,
+            -0.2555602788925171
+          ],
+          [
+            0.3269999921321869,
+            0.2736230790615082,
+            0.252530574798584
+          ]
+        ]
+      },
+      {
+        "file": "trap_far.glb",
+        "bytes": 40724,
+        "vertices": 997,
+        "triangles": 491,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.3269999921321869,
+            0.0,
+            -0.2555602788925171
+          ],
+          [
+            0.3269999921321869,
+            0.2736230790615082,
+            0.25248199701309204
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alarm",
+    "name": "警铃",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "alarm.glb",
+        "bytes": 238816,
+        "vertices": 1490,
+        "triangles": 762,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.2160000056028366,
+            0.0,
+            -0.11400000005960464
+          ],
+          [
+            0.2549999952316284,
+            0.27950000762939453,
+            0.17379942536354065
+          ]
+        ]
+      },
+      {
+        "file": "alarm_far.glb",
+        "bytes": 19360,
+        "vertices": 426,
+        "triangles": 224,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.2160000056028366,
+            0.0,
+            -0.11400000005960464
+          ],
+          [
+            0.2160000056028366,
+            0.27950000762939453,
+            0.11599999666213989
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mine",
+    "name": "地雷",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "mine.glb",
+        "bytes": 126024,
+        "vertices": 944,
+        "triangles": 548,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.23800000548362732,
+            0.0,
+            -0.23800000548362732
+          ],
+          [
+            0.23800000548362732,
+            0.1770000010728836,
+            0.23800000548362732
+          ]
+        ]
+      },
+      {
+        "file": "mine_far.glb",
+        "bytes": 14920,
+        "vertices": 352,
+        "triangles": 196,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.23800000548362732,
+            0.0,
+            -0.23800000548362732
+          ],
+          [
+            0.23800000548362732,
+            0.1770000010728836,
+            0.23800000548362732
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smoke",
+    "name": "烟雾弹",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "smoke.glb",
+        "bytes": 149904,
+        "vertices": 1320,
+        "triangles": 768,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.16555951535701752,
+            0.0,
+            -0.10700000077486038
+          ],
+          [
+            0.14655226469039917,
+            0.3413960039615631,
+            0.10700000077486038
+          ]
+        ]
+      },
+      {
+        "file": "smoke_far.glb",
+        "bytes": 30696,
+        "vertices": 732,
+        "triangles": 408,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.16555951535701752,
+            0.0,
+            -0.10700000077486038
+          ],
+          [
+            0.14704056084156036,
+            0.34216126799583435,
+            0.10700000077486038
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flare",
+    "name": "信号棒",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "flare.glb",
+        "bytes": 189548,
+        "vertices": 1281,
+        "triangles": 717,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.1568775475025177,
+            0.0,
+            -0.06499999761581421
+          ],
+          [
+            0.06499999761581421,
+            0.47999998927116394,
+            0.07299541682004929
+          ]
+        ]
+      },
+      {
+        "file": "flare_far.glb",
+        "bytes": 22272,
+        "vertices": 522,
+        "triangles": 264,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.1568775475025177,
+            0.0,
+            -0.05629165098071098
+          ],
+          [
+            0.06499999761581421,
+            0.47999998927116394,
+            0.07299541682004929
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bait",
+    "name": "诱饵",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "bait.glb",
+        "bytes": 102216,
+        "vertices": 1152,
+        "triangles": 580,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.23520062863826752,
+            0.0,
+            -0.1080000028014183
+          ],
+          [
+            0.23899999260902405,
+            0.2160000056028366,
+            0.1080000028014183
+          ]
+        ]
+      },
+      {
+        "file": "bait_far.glb",
+        "bytes": 15832,
+        "vertices": 380,
+        "triangles": 180,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.22013963758945465,
+            0.0,
+            -0.1080000028014183
+          ],
+          [
+            0.2305596023797989,
+            0.20153073966503143,
+            0.1080000028014183
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bandage",
+    "name": "绷带",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "bandage.glb",
+        "bytes": 170848,
+        "vertices": 1608,
+        "triangles": 936,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.22599999606609344,
+            0.0,
+            -0.08699999749660492
+          ],
+          [
+            0.2574999928474426,
+            0.27399998903274536,
+            0.08699999749660492
+          ]
+        ]
+      },
+      {
+        "file": "bandage_far.glb",
+        "bytes": 31708,
+        "vertices": 756,
+        "triangles": 432,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.22599999606609344,
+            0.0,
+            -0.08699999749660492
+          ],
+          [
+            0.2574999928474426,
+            0.27399998903274536,
+            0.08699999749660492
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "splint",
+    "name": "夹板",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "splint.glb",
+        "bytes": 222964,
+        "vertices": 1200,
+        "triangles": 576,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.26750001311302185,
+            0.0,
+            -0.14499999582767487
+          ],
+          [
+            0.26750001311302185,
+            0.11649999767541885,
+            0.14499999582767487
+          ]
+        ]
+      },
+      {
+        "file": "splint_far.glb",
+        "bytes": 14744,
+        "vertices": 288,
+        "triangles": 144,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.26750001311302185,
+            0.0,
+            -0.14499999582767487
+          ],
+          [
+            0.26750001311302185,
+            0.11649999767541885,
+            0.14499999582767487
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "antidote",
+    "name": "解毒剂",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "antidote.glb",
+        "bytes": 137864,
+        "vertices": 1224,
+        "triangles": 680,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.10000000149011612,
+            0.0,
+            -0.10000000149011612
+          ],
+          [
+            0.10000000149011612,
+            0.3160000145435333,
+            0.10599999874830246
+          ]
+        ]
+      },
+      {
+        "file": "antidote_far.glb",
+        "bytes": 20612,
+        "vertices": 456,
+        "triangles": 248,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.10000000149011612,
+            0.0,
+            -0.10000000149011612
+          ],
+          [
+            0.10000000149011612,
+            0.3160000145435333,
+            0.10599999874830246
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "herb",
+    "name": "草药",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "herb.glb",
+        "bytes": 176136,
+        "vertices": 1712,
+        "triangles": 776,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.16599999368190765,
+            5.312110806698911e-05,
+            -0.17100000381469727
+          ],
+          [
+            0.16599999368190765,
+            0.2549999952316284,
+            0.14980076253414154
+          ]
+        ]
+      },
+      {
+        "file": "herb_far.glb",
+        "bytes": 29644,
+        "vertices": 722,
+        "triangles": 292,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.16599999368190765,
+            0.0006476317066699266,
+            -0.17100000381469727
+          ],
+          [
+            0.16599999368190765,
+            0.2549999952316284,
+            0.149370014667511
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "berry",
+    "name": "浆果",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "berry.glb",
+        "bytes": 79464,
+        "vertices": 1136,
+        "triangles": 524,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.1770000010728836,
+            0.0,
+            -0.15384750068187714
+          ],
+          [
+            0.17100000381469727,
+            0.3382922410964966,
+            0.16764402389526367
+          ]
+        ]
+      },
+      {
+        "file": "berry_far.glb",
+        "bytes": 28352,
+        "vertices": 678,
+        "triangles": 344,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.1770000010728836,
+            0.0,
+            -0.15384750068187714
+          ],
+          [
+            0.17100000381469727,
+            0.3354800045490265,
+            0.1720000058412552
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ore",
+    "name": "矿石",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "ore.glb",
+        "bytes": 128064,
+        "vertices": 717,
+        "triangles": 316,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.20518545806407928,
+            0.0,
+            -0.16782251000404358
+          ],
+          [
+            0.22734372317790985,
+            0.3607792854309082,
+            0.1675027459859848
+          ]
+        ]
+      },
+      {
+        "file": "ore_far.glb",
+        "bytes": 20260,
+        "vertices": 477,
+        "triangles": 200,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.20518545806407928,
+            0.0,
+            -0.16514737904071808
+          ],
+          [
+            0.22734372317790985,
+            0.3607792854309082,
+            0.1580214500427246
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrap",
+    "name": "废料",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "scrap.glb",
+        "bytes": 156804,
+        "vertices": 1440,
+        "triangles": 716,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.2370000034570694,
+            0.0,
+            -0.17245101928710938
+          ],
+          [
+            0.24739868938922882,
+            0.18423861265182495,
+            0.19645102322101593
+          ]
+        ]
+      },
+      {
+        "file": "scrap_far.glb",
+        "bytes": 23948,
+        "vertices": 564,
+        "triangles": 292,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.2370000034570694,
+            0.0,
+            -0.17736858129501343
+          ],
+          [
+            0.2523952126502991,
+            0.187644824385643,
+            0.20136858522891998
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "metal",
+    "name": "金属锭",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "metal.glb",
+        "bytes": 84032,
+        "vertices": 285,
+        "triangles": 141,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.22599999606609344,
+            0.0,
+            -0.17499999701976776
+          ],
+          [
+            0.2280000001192093,
+            0.22300000488758087,
+            0.17499999701976776
+          ]
+        ]
+      },
+      {
+        "file": "metal_far.glb",
+        "bytes": 10180,
+        "vertices": 213,
+        "triangles": 105,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.22599999606609344,
+            0.0,
+            -0.17499999701976776
+          ],
+          [
+            0.2280000001192093,
+            0.22300000488758087,
+            0.17499999701976776
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wire",
+    "name": "线圈",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "wire.glb",
+        "bytes": 171276,
+        "vertices": 1654,
+        "triangles": 988,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.15700000524520874,
+            0.0,
+            -0.15461482107639313
+          ],
+          [
+            0.22499890625476837,
+            0.23000000417232513,
+            0.15461482107639313
+          ]
+        ]
+      },
+      {
+        "file": "wire_far.glb",
+        "bytes": 26084,
+        "vertices": 616,
+        "triangles": 336,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.14753174781799316,
+            0.0,
+            -0.15461482107639313
+          ],
+          [
+            0.22499890625476837,
+            0.23000000417232513,
+            0.15461482107639313
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fuel",
+    "name": "燃料",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "fuel.glb",
+        "bytes": 135532,
+        "vertices": 1684,
+        "triangles": 812,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.19629906117916107,
+            0.0,
+            -0.1276785284280777
+          ],
+          [
+            0.16300000250339508,
+            0.4189999997615814,
+            0.1276785284280777
+          ]
+        ]
+      },
+      {
+        "file": "fuel_far.glb",
+        "bytes": 21472,
+        "vertices": 524,
+        "triangles": 256,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.18982821702957153,
+            0.0,
+            -0.1276785284280777
+          ],
+          [
+            0.16300000250339508,
+            0.4189999997615814,
+            0.1276785284280777
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cloth",
+    "name": "布料",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "cloth.glb",
+        "bytes": 93704,
+        "vertices": 864,
+        "triangles": 412,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.2070000022649765,
+            0.0,
+            -0.14300000667572021
+          ],
+          [
+            0.23660650849342346,
+            0.1979999989271164,
+            0.14300000667572021
+          ]
+        ]
+      },
+      {
+        "file": "cloth_far.glb",
+        "bytes": 9492,
+        "vertices": 216,
+        "triangles": 108,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.2070000022649765,
+            0.0,
+            -0.14300000667572021
+          ],
+          [
+            0.2070000022649765,
+            0.1979999989271164,
+            0.14300000667572021
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leather",
+    "name": "皮革",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "leather.glb",
+        "bytes": 284032,
+        "vertices": 2724,
+        "triangles": 1592,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.2029999941587448,
+            0.0,
+            -0.16899999976158142
+          ],
+          [
+            0.2029999941587448,
+            0.261493444442749,
+            0.18919363617897034
+          ]
+        ]
+      },
+      {
+        "file": "leather_far.glb",
+        "bytes": 46244,
+        "vertices": 1128,
+        "triangles": 624,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.2029999941587448,
+            0.0,
+            -0.16899999976158142
+          ],
+          [
+            0.2029999941587448,
+            0.261493444442749,
+            0.18919363617897034
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "handheld_radio",
+    "name": "便携电台",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "handheld_radio.glb",
+        "bytes": 220848,
+        "vertices": 1824,
+        "triangles": 900,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.23427845537662506,
+            0.0,
+            -0.07349999994039536
+          ],
+          [
+            0.17100000381469727,
+            0.4562707543373108,
+            0.11400000005960464
+          ]
+        ]
+      },
+      {
+        "file": "handheld_radio_far.glb",
+        "bytes": 26536,
+        "vertices": 588,
+        "triangles": 304,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.23193347454071045,
+            0.0,
+            -0.07349999994039536
+          ],
+          [
+            0.17100000381469727,
+            0.4562707543373108,
+            0.11400000005960464
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "timber",
+    "name": "木板",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "timber.glb",
+        "bytes": 202600,
+        "vertices": 1500,
+        "triangles": 704,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.33899998664855957,
+            0.0,
+            -0.11599999666213989
+          ],
+          [
+            0.33899998664855957,
+            0.2304999977350235,
+            0.11599999666213989
+          ]
+        ]
+      },
+      {
+        "file": "timber_far.glb",
+        "bytes": 14844,
+        "vertices": 312,
+        "triangles": 156,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -0.3375000059604645,
+            0.0,
+            -0.11599999666213989
+          ],
+          [
+            0.3375000059604645,
+            0.2304999977350235,
+            0.11599999666213989
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jerky",
+    "name": "肉干",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "jerky.glb",
+        "bytes": 124732,
+        "vertices": 888,
+        "triangles": 456,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.18882551789283752,
+            0.0,
+            -0.15600000321865082
+          ],
+          [
+            0.18053434789180756,
+            0.10199999809265137,
+            0.15600000321865082
+          ]
+        ]
+      },
+      {
+        "file": "jerky_far.glb",
+        "bytes": 16892,
+        "vertices": 384,
+        "triangles": 200,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.18882551789283752,
+            0.0,
+            -0.15600000321865082
+          ],
+          [
+            0.18053434789180756,
+            0.10199999809265137,
+            0.15600000321865082
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pack",
+    "name": "野外背包",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "pack.glb",
+        "bytes": 218292,
+        "vertices": 2375,
+        "triangles": 1175,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.27900001406669617,
+            0.0,
+            -0.23927290737628937
+          ],
+          [
+            0.27900001406669617,
+            0.623843789100647,
+            0.20350000262260437
+          ]
+        ]
+      },
+      {
+        "file": "pack_far.glb",
+        "bytes": 22920,
+        "vertices": 537,
+        "triangles": 283,
+        "blended": 0,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.27300000190734863,
+            0.0,
+            -0.13300000131130219
+          ],
+          [
+            0.27300000190734863,
+            0.623843789100647,
+            0.20350000262260437
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "keycard",
+    "name": "门禁卡",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "keycard.glb",
+        "bytes": 67760,
+        "vertices": 607,
+        "triangles": 287,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.17599999904632568,
+            0.0,
+            -0.11249999701976776
+          ],
+          [
+            0.17599999904632568,
+            0.039000000804662704,
+            0.11249999701976776
+          ]
+        ]
+      },
+      {
+        "file": "keycard_far.glb",
+        "bytes": 9148,
+        "vertices": 207,
+        "triangles": 103,
+        "blended": 0,
+        "primitives": 1,
+        "bounds": [
+          [
+            -0.17599999904632568,
+            0.0,
+            -0.11249999701976776
+          ],
+          [
+            0.17599999904632568,
+            0.03700000047683716,
+            0.11249999701976776
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wolf",
+    "name": "灰狼",
+    "bones": 18,
+    "clips": [
+      {
+        "name": "Idle",
+        "seconds": 3.2
+      },
+      {
+        "name": "Gait",
+        "seconds": 0.58
+      },
+      {
+        "name": "Strike",
+        "seconds": 1
+      }
+    ],
+    "lods": [
+      {
+        "file": "wolf.glb",
+        "bytes": 791924,
+        "vertices": 8908,
+        "triangles": 4238,
+        "blended": 1624,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.25,
+            0.0,
+            -1.3554600477218628
+          ],
+          [
+            0.25,
+            1.0399999618530273,
+            0.8282870054244995
+          ]
+        ]
+      },
+      {
+        "file": "wolf_far.glb",
+        "bytes": 229172,
+        "vertices": 3004,
+        "triangles": 1412,
+        "blended": 854,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.25,
+            0.0,
+            -1.349737286567688
+          ],
+          [
+            0.25,
+            1.0399999618530273,
+            0.8238273859024048
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bear",
+    "name": "棕熊",
+    "bones": 18,
+    "clips": [
+      {
+        "name": "Idle",
+        "seconds": 3.2
+      },
+      {
+        "name": "Gait",
+        "seconds": 0.8
+      },
+      {
+        "name": "Strike",
+        "seconds": 1
+      }
+    ],
+    "lods": [
+      {
+        "file": "bear.glb",
+        "bytes": 842196,
+        "vertices": 9516,
+        "triangles": 4510,
+        "blended": 1376,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.5,
+            0.0,
+            -1.2351056337356567
+          ],
+          [
+            0.5,
+            1.4700000286102295,
+            1.2325483560562134
+          ]
+        ]
+      },
+      {
+        "file": "bear_far.glb",
+        "bytes": 224052,
+        "vertices": 2918,
+        "triangles": 1362,
+        "blended": 688,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.5,
+            0.0,
+            -1.2223639488220215
+          ],
+          [
+            0.5,
+            1.4700000286102295,
+            1.2220056056976318
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rabbit",
+    "name": "雪兔",
+    "bones": 17,
+    "clips": [
+      {
+        "name": "Idle",
+        "seconds": 3.2
+      },
+      {
+        "name": "Gait",
+        "seconds": 0.47
+      },
+      {
+        "name": "Strike",
+        "seconds": 1
+      }
+    ],
+    "lods": [
+      {
+        "file": "rabbit.glb",
+        "bytes": 625100,
+        "vertices": 6732,
+        "triangles": 3236,
+        "blended": 1172,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.1850000023841858,
+            0.0,
+            -0.4418186843395233
+          ],
+          [
+            0.1850000023841858,
+            0.7300000190734863,
+            0.40799999237060547
+          ]
+        ]
+      },
+      {
+        "file": "rabbit_far.glb",
+        "bytes": 168172,
+        "vertices": 2008,
+        "triangles": 970,
+        "blended": 526,
+        "primitives": 2,
+        "bounds": [
+          [
+            -0.1850000023841858,
+            0.0,
+            -0.4335365295410156
+          ],
+          [
+            0.1850000023841858,
+            0.7300000190734863,
+            0.4055309593677521
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "generator",
+    "name": "野外发电机",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "generator.glb",
+        "bytes": 847408,
+        "vertices": 11179,
+        "triangles": 5871,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -1.7000000476837158,
+            0.0,
+            -1.0
+          ],
+          [
+            1.7000000476837158,
+            2.799999952316284,
+            1.0
+          ]
+        ]
+      },
+      {
+        "file": "generator_far.glb",
+        "bytes": 122508,
+        "vertices": 3031,
+        "triangles": 1647,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -1.7000000476837158,
+            0.0,
+            -1.0
+          ],
+          [
+            1.7000000476837158,
+            2.799999952316284,
+            1.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transmitter",
+    "name": "求救发射台",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "transmitter.glb",
+        "bytes": 543308,
+        "vertices": 6500,
+        "triangles": 3276,
+        "blended": 0,
+        "primitives": 5,
+        "bounds": [
+          [
+            -0.800000011920929,
+            0.0,
+            -0.6000000238418579
+          ],
+          [
+            0.800000011920929,
+            3.5,
+            0.6000000238418579
+          ]
+        ]
+      },
+      {
+        "file": "transmitter_far.glb",
+        "bytes": 90116,
+        "vertices": 2214,
+        "triangles": 1148,
+        "blended": 0,
+        "primitives": 4,
+        "bounds": [
+          [
+            -0.800000011920929,
+            0.0,
+            -0.6000000238418579
+          ],
+          [
+            0.800000011920929,
+            3.5,
+            0.6000000238418579
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airplane",
+    "name": "雪橇式救援飞机",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "airplane.glb",
+        "bytes": 654664,
+        "vertices": 9508,
+        "triangles": 4926,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -4.800000190734863,
+            0.0,
+            -3.75
+          ],
+          [
+            4.800000190734863,
+            2.944080114364624,
+            3.75
+          ]
+        ]
+      },
+      {
+        "file": "airplane_far.glb",
+        "bytes": 125680,
+        "vertices": 3140,
+        "triangles": 1658,
+        "blended": 0,
+        "primitives": 3,
+        "bounds": [
+          [
+            -4.800000190734863,
+            0.0,
+            -3.75
+          ],
+          [
+            4.800000190734863,
+            2.944080114364624,
+            3.75
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "launch",
+    "name": "救生艇",
+    "bones": 0,
+    "clips": [],
+    "lods": [
+      {
+        "file": "launch.glb",
+        "bytes": 946680,
+        "vertices": 12224,
+        "triangles": 6412,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -1.149999976158142,
+            -0.5979999899864197,
+            -2.799999952316284
+          ],
+          [
+            1.149999976158142,
+            3.289708375930786,
+            2.7868566513061523
+          ]
+        ]
+      },
+      {
+        "file": "launch_far.glb",
+        "bytes": 145728,
+        "vertices": 3588,
+        "triangles": 1896,
+        "blended": 0,
+        "primitives": 6,
+        "bounds": [
+          [
+            -1.149999976158142,
+            -0.5979999899864197,
+            -2.799999952316284
+          ],
+          [
+            1.149999976158142,
+            3.2895758152008057,
+            2.7868566513061523
+          ]
+        ]
+      }
+    ]
+  }
+]

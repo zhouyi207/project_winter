@@ -1,0 +1,12 @@
+// 从正上方开始，顺时针排列。每次制作一件；材料项为 (物品, 数量)。
+[
+    (output: Torch,    ingredients: [(Wood, 1)]),
+    (output: Campfire, ingredients: [(Wood, 2)]),
+    (output: Grilled,  ingredients: [(Fish, 1)], fire: true),
+    (output: Steak,    ingredients: [(Meat, 1)], fire: true),
+    (output: Shovel,   ingredients: [(Wood, 1), (Stone, 1)]),
+    (output: Pickaxe,  ingredients: [(Wood, 2), (Stone, 2)]),
+    (output: Axe,      ingredients: [(Wood, 2), (Stone, 1)]),
+    (output: Knife,    ingredients: [(Stone, 2)]),
+    (output: Stick,    ingredients: [(Wood, 1)]),
+]

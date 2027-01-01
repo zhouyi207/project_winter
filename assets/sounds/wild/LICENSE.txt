@@ -1,0 +1,43 @@
+All source sounds are listed on Freesound under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+These excerpts were trimmed, level-adjusted and converted to mono 22050 Hz
+16-bit PCM WAV. Fire, blizzard and sea have crossfaded loop points. The
+other clips have short edge fades. Sharp fire and cast peaks were reduced.
+
+fire.wav — Wooden fire — dankri2
+https://freesound.org/people/dankri2/sounds/441399/
+
+blizzard.wav — Howling Wind Ambience — DBlover
+https://freesound.org/people/DBlover/sounds/405601/
+
+sea.wav — Calm ocean waves — SamsterBirdies
+https://freesound.org/people/SamsterBirdies/sounds/578524/
+
+wolf.wav — R11-45-Growling Dog.wav — craigsmith (large dog as wolf foley)
+https://freesound.org/people/craigsmith/sounds/479637/
+
+bear.wav — move and growl grizzly bear — Nivatius
+Yellowstone National Park, U.S. National Park Service (public domain)
+https://freesound.org/people/Nivatius/sounds/519596/
+
+cast.wav — Splash (low fall).mp3 — davidsonfreemedia (lure splash foley)
+https://freesound.org/people/davidsonfreemedia/sounds/504588/
+
+bite.wav — Water Splash in Lake 05.wav — vero.marengere
+https://freesound.org/people/vero.marengere/sounds/524524/
+
+reel.wav — Angel Fly Fish Reel Fast Wind_1.wav — paulprit
+https://freesound.org/people/paulprit/sounds/507068/
+
+hurt.wav — Male Grunting In Pain — elynch0901
+https://freesound.org/people/elynch0901/sounds/464486/
+
+breath.wav — Panting.wav — drewsimko
+https://freesound.org/people/drewsimko/sounds/682882/
+
+fall.wav — BODY FALL - V HVY - DIRT — leonelmail
+https://freesound.org/people/leonelmail/sounds/504626/
+
+step_ice.wav — Footsteps on frozen lake — SoundsLikeYukon
+https://freesound.org/people/SoundsLikeYukon/sounds/732880/

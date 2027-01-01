@@ -1,0 +1,69 @@
+Combat sound effects — Freesound
+
+All sources below are CC0 1.0 Universal (public domain dedication):
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Edits: selected individual cues from the high-quality MP3 previews,
+trimmed and faded the edges, adjusted levels and converted to mono
+22,050 Hz signed 16-bit PCM WAV. Times refer to the source previews.
+
+pistol.wav — 9mm pistol shot by michorvath (0.117–1.167 s)
+https://freesound.org/people/michorvath/sounds/427592/
+
+rifle.wav — Izhmash Saiga MK-106.wav by areniporgen (0.014–1.415 s)
+https://freesound.org/people/areniporgen/sounds/696023/
+
+shotgun.wav — 20 gauge shotgun gunshot by michorvath (0.048–1.224 s)
+https://freesound.org/people/michorvath/sounds/427595/
+
+bow.wav — SHOOTING_ARROW_SINGLE_ARCHERY_FOLEY_03 by JoeDinesSound (2.547–2.787 s)
+https://freesound.org/people/JoeDinesSound/sounds/534953/
+
+crossbow.wav — EK Cobra Pistol Crossbow.mp3 by Tairblenn (20.400–20.588 s)
+https://freesound.org/people/Tairblenn/sounds/540406/
+
+reload.wav — Remington 870 12 Gauge Shotgun Ejecting Round Then Chambering Another.wav by shelbyshark (7.051–8.596 s)
+https://freesound.org/people/shelbyshark/sounds/508245/
+
+reload_pistol.wav — Pistol - Glock 17 Handling by Benthran (7.935–9.090 s)
+https://freesound.org/people/Benthran/sounds/880542/
+
+reload_rifle.wav — 22 Bolt.wav by Danwardvs (0.000–1.265 s)
+https://freesound.org/people/Danwardvs/sounds/204204/
+
+dry_fire.wav — Taurus G2c Dry Trigger Pull by NoonerBear (0.465–0.695 s)
+https://freesound.org/people/NoonerBear/sounds/589848/
+
+nock.wav — SHOOTING_ARROW_SINGLE_ARCHERY_FOLEY_02 by JoeDinesSound (0.090–0.713 s, setup only)
+https://freesound.org/people/JoeDinesSound/sounds/534951/
+
+cock_crossbow.wav — EK Cobra Pistol Crossbow.mp3 by Tairblenn (0.090–1.340 s, lever only)
+https://freesound.org/people/Tairblenn/sounds/540406/
+
+swing.wav — Whoosh - Long Bamboo stick - OS ST 13 by Sadiquecat (0.040–0.407 s)
+https://freesound.org/people/Sadiquecat/sounds/855844/
+
+strike.wav — ARROW_WOOD_IMPACT_SINGLE_ARCHERY_01 by JoeDinesSound (0.107–0.352 s)
+https://freesound.org/people/JoeDinesSound/sounds/534956/
+
+alarm.wav — Twin Bell Alarm Clock Continuous Ringing by cryptidcat (0.662–2.432 s)
+https://freesound.org/people/cryptidcat/sounds/743963/
+
+trap.wav — Bear Trap by ThePriest909 (full 0.498 s)
+https://freesound.org/people/ThePriest909/sounds/278203/
+Original metal recordings credited by ThePriest909 (also CC0):
+  ra_gun — https://freesound.org/people/ra_gun/sounds/83374/
+  ra_gun — https://freesound.org/people/ra_gun/sounds/83454/
+  Denis Chapon — https://freesound.org/people/Denis%20Chapon/sounds/109436/
+  romulofs — https://freesound.org/people/romulofs/sounds/127550/
+  Stereo Surgeon — https://freesound.org/people/Stereo%20Surgeon/sounds/262516/
+  michorvath — https://freesound.org/people/michorvath/sounds/270588/
+
+mine.wav — Dynamite explosion in the mountain by felix.blume (0.055–3.690 s)
+https://freesound.org/people/felix.blume/sounds/251401/
+
+flare.wav — ROAD FLARE.wav by frankelmedico (2.389–4.460 s)
+https://freesound.org/people/frankelmedico/sounds/348766/
+
+smoke.wav — Steam/hiss by wubitog (0.033–1.413 s)
+https://freesound.org/people/wubitog/sounds/234782/

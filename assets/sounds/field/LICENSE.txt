@@ -1,0 +1,51 @@
+Field actions — Freesound CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+All sources below are CC0. Excerpts of Freesound HQ previews (times in seconds),
+trimmed, faded, gain adjusted, peak limited where needed and converted to
+mono 22050 Hz 16-bit PCM WAV.
+
+chop.wav — Axe chopping wood by xkeril (0.250–0.600)
+https://freesound.org/people/xkeril/sounds/753925/
+
+mine_rock.wav — Garden pickaxe hitting rock by Sadiquecat (2.284–2.604)
+https://freesound.org/people/Sadiquecat/sounds/855629/
+
+dig.wav — Snow shovel.m4a by Tompalompa (0.845–2.035)
+https://freesound.org/people/Tompalompa/sounds/475925/
+
+ice.wav — ice cracking by getwecked (0.485–1.104)
+https://freesound.org/people/getwecked/sounds/764657/
+
+gather.wav — LeavesRustlingFast07 by falcospizaetus (0.000–0.450)
+https://freesound.org/people/falcospizaetus/sounds/489941/
+
+search.wav — searching through bag.wav by sidequesting (3.830–4.910)
+https://freesound.org/people/sidequesting/sounds/540850/
+
+repair.wav — Socket Wrench by xxqmanxx (2.230–3.090)
+https://freesound.org/people/xxqmanxx/sounds/147018/
+
+craft.wav — SFXhammer-Ext_Hitting a nail with a hammer_Kaylin_OwSfx by KaylinSchafer (1.080–1.287)
+https://freesound.org/people/KaylinSchafer/sounds/707983/
+
+pour.wav — Pouring water into a glass by ahamirikia (0.325–1.800)
+https://freesound.org/people/ahamirikia/sounds/710550/
+
+eat.wav — Eating an apple.OWI.wav by Legand569 (7.112–7.720)
+https://freesound.org/people/Legand569/sounds/659925/
+
+treat.wav — Cloth Rip Even Long by Rudmer_Rotteveel (0.000–0.585)
+https://freesound.org/people/Rudmer_Rotteveel/sounds/591527/
+
+equip.wav — Foley_Object_Toolbox_Metal_PickUp_Mono.wav by Nox_Sound (1.333–1.760)
+https://freesound.org/people/Nox_Sound/sounds/556647/
+
+drop.wav — Backpack Drop.wav by CalGre (0.360–0.840)
+https://freesound.org/people/CalGre/sounds/467118/
+
+place.wav — Wooden Planks 01.wav by Tim_Verberne (5.163–5.645)
+https://freesound.org/people/Tim_Verberne/sounds/537755/
+
+ignite.wav — Match Strike by dpusetic (0.040–0.990)
+https://freesound.org/people/dpusetic/sounds/365037/

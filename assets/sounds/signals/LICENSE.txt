@@ -1,0 +1,23 @@
+本组素材均采用 CC0 1.0：https://creativecommons.org/publicdomain/zero/1.0/
+统一转换为单声道 22050 Hz、16 位 PCM WAV 并调整音量；部分录音剪取片段，边缘作短淡入/淡出。
+
+Interface Sounds (1.0) — Kenney.nl
+https://opengameart.org/content/interface-sounds
+  select.wav   — Audio/select_002.ogg
+  back.wav     — Audio/back_003.ogg
+  focus.wav    — Audio/tick_001.ogg
+  confirm.wav  — Audio/confirmation_002.ogg
+  error.wav    — Audio/error_004.ogg
+  mark.wav     — Audio/glass_004.ogg
+
+Freesound 高清试听版：
+  page.wav — Page Turn (1)，OwlStorm / Ashe Kirk
+  https://freesound.org/people/OwlStorm/sounds/151220/
+  radio.wav — Walkie-talkie end of transmission，LukaCafuka
+  https://freesound.org/people/LukaCafuka/sounds/760245/
+  static.wav — Walkie Talkie radio static，SEF7（0–0.73 秒）
+  https://freesound.org/people/SEF7/sounds/701330/
+  avalanche.wav — Snow - Collapse and fall，Vrymaa（29.14–32.94 秒）
+  https://freesound.org/people/Vrymaa/sounds/775014/
+  generator.wav — [Loopable] Generator or Lawn Mower Running，sketchy.dog（0.123–5.347 秒）
+  https://freesound.org/people/sketchy.dog/sounds/680119/

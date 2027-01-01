@@ -1,0 +1,24 @@
+// 每次挥击只结算一次。单机或房主启动时读取，所有客户端共用房主的数值。
+(
+    fists: 8,
+    axe: 32,
+    stick: 16,
+    shovel: 24,
+    pickaxe: 28,
+    knife: 20,
+    // 霰弹枪为近距离伤害。毒饵对野兽即时生效，玩家每秒结算中毒或流血。
+    arsenal: (
+        bow: 27,
+        crossbow: 42,
+        pistol: 24,
+        rifle: 56,
+        shotgun: 64,
+        spear: 29,
+        stone: 12,
+        trap: 18,
+        mine: 72,
+        bait: 85,
+        bleeding: 2,
+        poison: 3,
+    ),
+)
